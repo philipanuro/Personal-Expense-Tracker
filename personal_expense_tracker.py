@@ -37,7 +37,7 @@ print("Total Income:,income")
 
 print("Remaining Balance:",balance)
 
-total_expenses = food + transport + shopping +
+total_expenses = food + transport + shopping + entertainment
 
 print(total_expenses)
 
